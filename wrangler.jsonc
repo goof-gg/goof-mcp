@@ -1,0 +1,11 @@
+{
+  // mcp.goof.gg: the hosted GOOF MCP server. Deploy: npm run deploy
+  // Secret (wrangler secret put MCP_SECRET): 32+ random characters; seals the sign-in data. Changing it only
+  // cancels sign-ins in progress; connected assistants keep working.
+  "name": "goof-mcp",
+  "main": "./worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "mcp.goof.gg", "custom_domain": true }],
+  "observability": { "enabled": true }
+}

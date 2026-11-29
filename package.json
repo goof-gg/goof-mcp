@@ -1,0 +1,19 @@
+{
+  "name": "goof-mcp",
+  "version": "1.0.0",
+  "description": "MCP server to build and publish games on GOOF with an AI assistant (Claude, ChatGPT, Grok, Cursor...)",
+  "type": "module",
+  "bin": { "goof-mcp": "bin/goof-mcp.mjs" },
+  "main": "src/core.js",
+  "files": ["bin", "src", "guide", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "node scripts/build-guide.mjs",
+    "test": "node scripts/build-guide.mjs && node test/test.mjs",
+    "deploy": "npx --yes wrangler@4 deploy"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "goof", "games", "html5", "game-publishing", "claude", "chatgpt", "grok"],
+  "homepage": "https://github.com/goof-gg/goof-mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/goof-gg/goof-mcp.git" },
+  "license": "MIT"
+}
